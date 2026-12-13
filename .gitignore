@@ -1,0 +1,26 @@
+# Signing material: never commit these.
+keystore.jks
+*.jks
+*.keystore
+.ks_pass
+*.ks_pass
+
+# API keys and tokens (the site host key, GitHub tokens, anything secret).
+.nckey
+*nckey*
+*.token
+.env
+.env.*
+
+# Build output
+build/
+out/
+*.apk
+*.idsig
+*.dex
+*.class
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+*.swp
